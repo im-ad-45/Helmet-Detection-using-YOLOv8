@@ -1,0 +1,5 @@
+﻿*.docx
+runs/
+dataset/
+raw_dataset/
+*.cache
